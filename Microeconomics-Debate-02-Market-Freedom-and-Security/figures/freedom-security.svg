@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="589.68pt" height="286.704pt" viewBox="0 0 589.68 286.704" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 286.704 
+L 589.68 286.704 
+L 589.68 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 27 186.9186 
+L 183.24 186.9186 
+Q 189.936 186.9186 189.936 180.543 
+L 189.936 61.0005 
+Q 189.936 54.6249 183.24 54.6249 
+L 27 54.6249 
+Q 20.304 54.6249 20.304 61.0005 
+L 20.304 180.543 
+Q 20.304 186.9186 27 186.9186 
+z
+" clip-path="url(#pee25d65b26)" style="fill: #ffffff; stroke: #244966; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 216.72 186.9186 
+L 372.96 186.9186 
+Q 379.656 186.9186 379.656 180.543 
+L 379.656 61.0005 
+Q 379.656 54.6249 372.96 54.6249 
+L 216.72 54.6249 
+Q 210.024 54.6249 210.024 61.0005 
+L 210.024 180.543 
+Q 210.024 186.9186 216.72 186.9186 
+z
+" clip-path="url(#pee25d65b26)" style="fill: #ffffff; stroke: #18857b; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 406.44 186.9186 
+L 562.68 186.9186 
+Q 569.376 186.9186 569.376 180.543 
+L 569.376 61.0005 
+Q 569.376 54.6249 562.68 54.6249 
+L 406.44 54.6249 
+Q 399.744 54.6249 399.744 61.0005 
+L 399.744 180.543 
+Q 399.744 186.9186 406.44 186.9186 
+z
+" clip-path="url(#pee25d65b26)" style="fill: #ffffff; stroke: #d99138; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11.1px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #244966" x="37.044" y="84.311166" transform="rotate(-0 37.044 84.311166)">Personal networks</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #152a3a" transform="translate(37.044 109.737581)">Informal help</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #152a3a" transform="translate(37.044 124.144745)">Social accountability</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #152a3a" transform="translate(37.044 138.551909)">Potential dependence</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11.1px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18857b" x="226.764" y="84.311166" transform="rotate(-0 226.764 84.311166)">Impersonal markets</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #152a3a" transform="translate(226.764 109.737581)">Choice and exit</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #152a3a" transform="translate(226.764 124.144745)">Price signals</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #152a3a" transform="translate(226.764 138.551909)">Potential coverage gaps</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11.1px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #d99138" x="416.484" y="84.311166" transform="rotate(-0 416.484 84.311166)">Complementary design</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #152a3a" transform="translate(416.484 109.737581)">Market autonomy</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #152a3a" transform="translate(416.484 124.144745)">Formal risk pooling</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #152a3a" transform="translate(416.484 138.551909)">Voluntary civic ties</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 190.822588 122.1 
+Q 199.981792 122.1 206.904929 122.1 
+" style="fill: none; stroke: #6b7b86; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 202.504929 119.9 
+L 206.904929 122.1 
+L 202.504929 124.3 
+" style="fill: none; stroke: #6b7b86; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 380.542588 122.1 
+Q 389.701792 122.1 396.624929 122.1 
+" style="fill: none; stroke: #6b7b86; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 392.224929 119.9 
+L 396.624929 122.1 
+L 392.224929 124.3 
+" style="fill: none; stroke: #6b7b86; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #152a3a" x="27" y="40.143188" transform="rotate(-0 27 40.143188)">Institutional alternatives: autonomy and resilience</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b7b86" x="27" y="231.0165" transform="rotate(-0 27 231.0165)">Conceptual mechanisms, not empirical rankings or numerical measurements.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pee25d65b26">
+   <rect x="15.84" y="15.84" width="558" height="255.024"/>
+  </clipPath>
+ </defs>
+</svg>
