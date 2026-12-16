@@ -1,226 +1,186 @@
 {
   "date": "2026-12-16",
+  "strategy": "History-preserving subtree imports; source files unchanged",
   "sources": [
     {
       "repository": "Mohammadmsh84/Microeconomics-Debate-01-Political-Economy",
       "branch": "main",
-      "tree": "1c13f1e519c6af07e9c180619f2f6bdaa8e613fa",
-      "prefix": "Microeconomics-Debate-01-Political-Economy"
+      "commit": "1c13f1e519c6af07e9c180619f2f6bdaa8e613fa",
+      "tree": "41d4fb97912ebd39a1caab625a893f42c090967c",
+      "directory": "Microeconomics-Debate-01-Political-Economy",
+      "files": {
+        "README.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "1291b0158ce06e8d46dfbd777c8c1eb078a3fc89"
+        },
+        "figures/externality.svg": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "f7f6bafb181c6617cd4b78a8402b53de20082140"
+        }
+      }
     },
     {
       "repository": "Mohammadmsh84/Microeconomics-Debate-02-Market-Freedom-and-Security",
       "branch": "main",
-      "tree": "4f56f481638a1dd3749d2e5b766fa6196edc05da",
-      "prefix": "Microeconomics-Debate-02-Market-Freedom-and-Security"
+      "commit": "4f56f481638a1dd3749d2e5b766fa6196edc05da",
+      "tree": "b8ce8706beb9470db8186df2ac9d4ba259a17ad8",
+      "directory": "Microeconomics-Debate-02-Market-Freedom-and-Security",
+      "files": {
+        "README.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "26b387f303897c87590f1048f3c72a49190d8a1e"
+        },
+        "figures/freedom-security.svg": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "c36d8d795f13ec7dd4e431fd4449e216c5a7b804"
+        },
+        "presentation-outline.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "abe55ab354ef941664cafa866c7550f20094705d"
+        }
+      }
     },
     {
       "repository": "Mohammadmsh84/Microeconomics-Workshop-01-Behavior-and-Choice",
       "branch": "main",
-      "tree": "432e846cba1175bb0817793d7bb78c10ab47c300",
-      "prefix": "Microeconomics-Workshop-01-Behavior-and-Choice"
+      "commit": "432e846cba1175bb0817793d7bb78c10ab47c300",
+      "tree": "70c1e53aa2d3ab9db8e60563dd7eb875b2be1a7a",
+      "directory": "Microeconomics-Workshop-01-Behavior-and-Choice",
+      "files": {
+        "README.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "0d3fc4ae357dc8352227eda48aa52c82610fc0fc"
+        },
+        "analysis.py": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "5b81af5ab999de69fa99a51268082c85d8459f38"
+        },
+        "data/control-transfers.csv": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "083464633543486214942f51892b4bbb712fbee0"
+        },
+        "data/token-allocation.csv": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "53fc24ee24fc6e5b3b716801ab7fd14c36516897"
+        },
+        "figures/control-transfers.svg": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7146f8961a551ff3a835b90edf2720272ded8f49"
+        },
+        "figures/housing-budget.svg": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "c9ddddda1add910de4a7763a34999671b3c1b24f"
+        },
+        "figures/token-budgets.svg": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "d79fc66135e4b8c32ba93af7af1c43442e4a01b0"
+        }
+      }
     },
     {
       "repository": "Mohammadmsh84/Microeconomics-Workshop-02-Markets-and-Institutions",
       "branch": "main",
-      "tree": "d5e82d6f17f14a11e68e7a1386a27d5b835c048a",
-      "prefix": "Microeconomics-Workshop-02-Markets-and-Institutions"
+      "commit": "d5e82d6f17f14a11e68e7a1386a27d5b835c048a",
+      "tree": "8fc42126d9aedbb67c566545021f0481a4eeb05f",
+      "directory": "Microeconomics-Workshop-02-Markets-and-Institutions",
+      "files": {
+        "README.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "35240d7f2d09c578ed38b185baa6ff5169cbaf8e"
+        },
+        "data/food-bank-comparison.csv": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a0746debd9a3598c8230eb7326ac7a240c76c442"
+        },
+        "figures/food-bank-results.svg": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "d7aed70499b508b7d7a96274aefd655f7ba15414"
+        },
+        "figures/price-controls.svg": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "70b0ad669f8541f50c07da481a2492bd1a1d370c"
+        },
+        "figures/tin-market.svg": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "170b0f307f79e96b4a362da4b832de842d542906"
+        }
+      }
     },
     {
       "repository": "Mohammadmsh84/Microeconomics-Workshop-03-Game-Theory",
       "branch": "main",
-      "tree": "90e921c93191cb50f3a9334dacb59ace0b019152",
-      "prefix": "Microeconomics-Workshop-03-Game-Theory"
-    }
-  ],
-  "files": [
-    {
-      "source": "Microeconomics-Debate-01-Political-Economy",
-      "path": "README.md",
-      "target": "Microeconomics-Debate-01-Political-Economy/README.md",
-      "sha": "1291b0158ce06e8d46dfbd777c8c1eb078a3fc89",
-      "bytes": 8851
-    },
-    {
-      "source": "Microeconomics-Debate-01-Political-Economy",
-      "path": "figures/externality.svg",
-      "target": "Microeconomics-Debate-01-Political-Economy/figures/externality.svg",
-      "sha": "f7f6bafb181c6617cd4b78a8402b53de20082140",
-      "bytes": 19116
-    },
-    {
-      "source": "Microeconomics-Debate-02-Market-Freedom-and-Security",
-      "path": "README.md",
-      "target": "Microeconomics-Debate-02-Market-Freedom-and-Security/README.md",
-      "sha": "26b387f303897c87590f1048f3c72a49190d8a1e",
-      "bytes": 10176
-    },
-    {
-      "source": "Microeconomics-Debate-02-Market-Freedom-and-Security",
-      "path": "figures/freedom-security.svg",
-      "target": "Microeconomics-Debate-02-Market-Freedom-and-Security/figures/freedom-security.svg",
-      "sha": "c36d8d795f13ec7dd4e431fd4449e216c5a7b804",
-      "bytes": 5608
-    },
-    {
-      "source": "Microeconomics-Debate-02-Market-Freedom-and-Security",
-      "path": "presentation-outline.md",
-      "target": "Microeconomics-Debate-02-Market-Freedom-and-Security/presentation-outline.md",
-      "sha": "abe55ab354ef941664cafa866c7550f20094705d",
-      "bytes": 3758
-    },
-    {
-      "source": "Microeconomics-Workshop-01-Behavior-and-Choice",
-      "path": "README.md",
-      "target": "Microeconomics-Workshop-01-Behavior-and-Choice/README.md",
-      "sha": "0d3fc4ae357dc8352227eda48aa52c82610fc0fc",
-      "bytes": 19269
-    },
-    {
-      "source": "Microeconomics-Workshop-01-Behavior-and-Choice",
-      "path": "analysis.py",
-      "target": "Microeconomics-Workshop-01-Behavior-and-Choice/analysis.py",
-      "sha": "5b81af5ab999de69fa99a51268082c85d8459f38",
-      "bytes": 1509
-    },
-    {
-      "source": "Microeconomics-Workshop-01-Behavior-and-Choice",
-      "path": "data/control-transfers.csv",
-      "target": "Microeconomics-Workshop-01-Behavior-and-Choice/data/control-transfers.csv",
-      "sha": "083464633543486214942f51892b4bbb712fbee0",
-      "bytes": 94
-    },
-    {
-      "source": "Microeconomics-Workshop-01-Behavior-and-Choice",
-      "path": "data/token-allocation.csv",
-      "target": "Microeconomics-Workshop-01-Behavior-and-Choice/data/token-allocation.csv",
-      "sha": "53fc24ee24fc6e5b3b716801ab7fd14c36516897",
-      "bytes": 101
-    },
-    {
-      "source": "Microeconomics-Workshop-01-Behavior-and-Choice",
-      "path": "figures/control-transfers.svg",
-      "target": "Microeconomics-Workshop-01-Behavior-and-Choice/figures/control-transfers.svg",
-      "sha": "7146f8961a551ff3a835b90edf2720272ded8f49",
-      "bytes": 11916
-    },
-    {
-      "source": "Microeconomics-Workshop-01-Behavior-and-Choice",
-      "path": "figures/housing-budget.svg",
-      "target": "Microeconomics-Workshop-01-Behavior-and-Choice/figures/housing-budget.svg",
-      "sha": "c9ddddda1add910de4a7763a34999671b3c1b24f",
-      "bytes": 9404
-    },
-    {
-      "source": "Microeconomics-Workshop-01-Behavior-and-Choice",
-      "path": "figures/token-budgets.svg",
-      "target": "Microeconomics-Workshop-01-Behavior-and-Choice/figures/token-budgets.svg",
-      "sha": "d79fc66135e4b8c32ba93af7af1c43442e4a01b0",
-      "bytes": 63937
-    },
-    {
-      "source": "Microeconomics-Workshop-02-Markets-and-Institutions",
-      "path": "README.md",
-      "target": "Microeconomics-Workshop-02-Markets-and-Institutions/README.md",
-      "sha": "35240d7f2d09c578ed38b185baa6ff5169cbaf8e",
-      "bytes": 14011
-    },
-    {
-      "source": "Microeconomics-Workshop-02-Markets-and-Institutions",
-      "path": "data/food-bank-comparison.csv",
-      "target": "Microeconomics-Workshop-02-Markets-and-Institutions/data/food-bank-comparison.csv",
-      "sha": "a0746debd9a3598c8230eb7326ac7a240c76c442",
-      "bytes": 88
-    },
-    {
-      "source": "Microeconomics-Workshop-02-Markets-and-Institutions",
-      "path": "figures/food-bank-results.svg",
-      "target": "Microeconomics-Workshop-02-Markets-and-Institutions/figures/food-bank-results.svg",
-      "sha": "d7aed70499b508b7d7a96274aefd655f7ba15414",
-      "bytes": 8228
-    },
-    {
-      "source": "Microeconomics-Workshop-02-Markets-and-Institutions",
-      "path": "figures/price-controls.svg",
-      "target": "Microeconomics-Workshop-02-Markets-and-Institutions/figures/price-controls.svg",
-      "sha": "70b0ad669f8541f50c07da481a2492bd1a1d370c",
-      "bytes": 18281
-    },
-    {
-      "source": "Microeconomics-Workshop-02-Markets-and-Institutions",
-      "path": "figures/tin-market.svg",
-      "target": "Microeconomics-Workshop-02-Markets-and-Institutions/figures/tin-market.svg",
-      "sha": "170b0f307f79e96b4a362da4b832de842d542906",
-      "bytes": 15111
-    },
-    {
-      "source": "Microeconomics-Workshop-03-Game-Theory",
-      "path": "README.md",
-      "target": "Microeconomics-Workshop-03-Game-Theory/README.md",
-      "sha": "d64d71adcf476cf5a9efc7c0fee77ae37c811489",
-      "bytes": 14007
-    },
-    {
-      "source": "Microeconomics-Workshop-03-Game-Theory",
-      "path": "analysis.py",
-      "target": "Microeconomics-Workshop-03-Game-Theory/analysis.py",
-      "sha": "519f8e9aecebf7461eb52e1e1b73a9d1d7733389",
-      "bytes": 1326
-    },
-    {
-      "source": "Microeconomics-Workshop-03-Game-Theory",
-      "path": "data/classroom-decisions.csv",
-      "target": "Microeconomics-Workshop-03-Game-Theory/data/classroom-decisions.csv",
-      "sha": "c2f8fbae4c0947bf261fc90d6bff313faa43e049",
-      "bytes": 124
-    },
-    {
-      "source": "Microeconomics-Workshop-03-Game-Theory",
-      "path": "data/evolution-trajectories.csv",
-      "target": "Microeconomics-Workshop-03-Game-Theory/data/evolution-trajectories.csv",
-      "sha": "3f15666d41ace80f5cf482ab8f5168ca68e21c22",
-      "bytes": 111
-    },
-    {
-      "source": "Microeconomics-Workshop-03-Game-Theory",
-      "path": "data/noise-composition.csv",
-      "target": "Microeconomics-Workshop-03-Game-Theory/data/noise-composition.csv",
-      "sha": "5c583c7a17a2bdcbd20b0e7b6db21326ec52aac8",
-      "bytes": 90
-    },
-    {
-      "source": "Microeconomics-Workshop-03-Game-Theory",
-      "path": "data/prisoners-dilemma.csv",
-      "target": "Microeconomics-Workshop-03-Game-Theory/data/prisoners-dilemma.csv",
-      "sha": "fb6a1f820c1077db48a8d01047633b21a3cc5279",
-      "bytes": 128
-    },
-    {
-      "source": "Microeconomics-Workshop-03-Game-Theory",
-      "path": "figures/defector-evolution.svg",
-      "target": "Microeconomics-Workshop-03-Game-Theory/figures/defector-evolution.svg",
-      "sha": "7a1e7e2344277c81658ffbcc2adeb434eca9b516",
-      "bytes": 14685
-    },
-    {
-      "source": "Microeconomics-Workshop-03-Game-Theory",
-      "path": "figures/investment-payoff.svg",
-      "target": "Microeconomics-Workshop-03-Game-Theory/figures/investment-payoff.svg",
-      "sha": "1b10e92eec2d72037ea6dab036e6d437c292df9e",
-      "bytes": 15901
-    },
-    {
-      "source": "Microeconomics-Workshop-03-Game-Theory",
-      "path": "figures/noise-composition.svg",
-      "target": "Microeconomics-Workshop-03-Game-Theory/figures/noise-composition.svg",
-      "sha": "76a3ad8145635781e9f424ca4b8251ca402f6480",
-      "bytes": 13310
-    },
-    {
-      "source": "Microeconomics-Workshop-03-Game-Theory",
-      "path": "figures/volunteer-equilibrium.svg",
-      "target": "Microeconomics-Workshop-03-Game-Theory/figures/volunteer-equilibrium.svg",
-      "sha": "9854fddc879ab82b2259cd6d71621e8c94c2ccc9",
-      "bytes": 15196
+      "commit": "90e921c93191cb50f3a9334dacb59ace0b019152",
+      "tree": "2c6f133e6758b2fe9be6b47b24719607373b6497",
+      "directory": "Microeconomics-Workshop-03-Game-Theory",
+      "files": {
+        "README.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "d64d71adcf476cf5a9efc7c0fee77ae37c811489"
+        },
+        "analysis.py": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "519f8e9aecebf7461eb52e1e1b73a9d1d7733389"
+        },
+        "data/classroom-decisions.csv": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "c2f8fbae4c0947bf261fc90d6bff313faa43e049"
+        },
+        "data/evolution-trajectories.csv": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "3f15666d41ace80f5cf482ab8f5168ca68e21c22"
+        },
+        "data/noise-composition.csv": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "5c583c7a17a2bdcbd20b0e7b6db21326ec52aac8"
+        },
+        "data/prisoners-dilemma.csv": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "fb6a1f820c1077db48a8d01047633b21a3cc5279"
+        },
+        "figures/defector-evolution.svg": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7a1e7e2344277c81658ffbcc2adeb434eca9b516"
+        },
+        "figures/investment-payoff.svg": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "1b10e92eec2d72037ea6dab036e6d437c292df9e"
+        },
+        "figures/noise-composition.svg": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "76a3ad8145635781e9f424ca4b8251ca402f6480"
+        },
+        "figures/volunteer-equilibrium.svg": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "9854fddc879ab82b2259cd6d71621e8c94c2ccc9"
+        }
+      }
     }
   ]
 }

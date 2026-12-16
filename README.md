@@ -2,24 +2,48 @@
 
 Three workshops and two debates on choice, markets, institutions, game theory, and political economy.
 
-Maintained by **Mohammad Mahdi Shamsaei**. This repository brings the previously separate coursework repositories into one browsable collection. Each original repository has its own directory, so its relative links, figures, reports, and code stay together.
+**Maintainer: Mohammad Mahdi Shamsaei**
+
+This collection brings the previously separate course repositories together. Each assignment keeps its original directory structure, English explanations, figures, source files, and reports.
 
 ## Coursework index
 
-| Section | Contents |
-| --- | --- |
-| [Debate 01 Political Economy](Microeconomics-Debate-01-Political-Economy/README.md) | [Browse files](Microeconomics-Debate-01-Political-Economy/) |
-| [Debate 02 Market Freedom and Security](Microeconomics-Debate-02-Market-Freedom-and-Security/README.md) | [Browse files](Microeconomics-Debate-02-Market-Freedom-and-Security/) |
-| [Workshop 01 Behavior and Choice](Microeconomics-Workshop-01-Behavior-and-Choice/README.md) | [Browse files](Microeconomics-Workshop-01-Behavior-and-Choice/) |
-| [Workshop 02 Markets and Institutions](Microeconomics-Workshop-02-Markets-and-Institutions/README.md) | [Browse files](Microeconomics-Workshop-02-Markets-and-Institutions/) |
-| [Workshop 03 Game Theory](Microeconomics-Workshop-03-Game-Theory/README.md) | [Browse files](Microeconomics-Workshop-03-Game-Theory/) |
+| Section | Files | Guide |
+| --- | ---: | --- |
+| [Debate 01 Political Economy](Microeconomics-Debate-01-Political-Economy/) | 2 | [English README](Microeconomics-Debate-01-Political-Economy/README.md) |
+| [Debate 02 Market Freedom and Security](Microeconomics-Debate-02-Market-Freedom-and-Security/) | 3 | [English README](Microeconomics-Debate-02-Market-Freedom-and-Security/README.md) |
+| [Workshop 01 Behavior and Choice](Microeconomics-Workshop-01-Behavior-and-Choice/) | 7 | [English README](Microeconomics-Workshop-01-Behavior-and-Choice/README.md) |
+| [Workshop 02 Markets and Institutions](Microeconomics-Workshop-02-Markets-and-Institutions/) | 5 | [English README](Microeconomics-Workshop-02-Markets-and-Institutions/README.md) |
+| [Workshop 03 Game Theory](Microeconomics-Workshop-03-Game-Theory/) | 10 | [English README](Microeconomics-Workshop-03-Game-Theory/README.md) |
 
-## Working with the collection
+## Explore the results
 
-Open a section's README for its explanations and figures. Run any code from that section's directory and follow its own dependency and data instructions. Existing reports retain their original language.
+### Debate 01 Political Economy
 
-## Migration and provenance
+[![Result preview](Microeconomics-Debate-01-Political-Economy/figures/externality.svg)](Microeconomics-Debate-01-Political-Economy/README.md)
 
-All tracked files from each source's default branch were copied without changing their bytes. The original repositories retain their commit histories and are archived with links here. See [MIGRATION.json](MIGRATION.json) for source tree hashes and the file mapping.
+### Debate 02 Market Freedom and Security
 
-Original authorship, acknowledgments, and any licenses in the individual sections continue to apply.
+[![Result preview](Microeconomics-Debate-02-Market-Freedom-and-Security/figures/freedom-security.svg)](Microeconomics-Debate-02-Market-Freedom-and-Security/README.md)
+
+### Workshop 01 Behavior and Choice
+
+[![Result preview](Microeconomics-Workshop-01-Behavior-and-Choice/figures/control-transfers.svg)](Microeconomics-Workshop-01-Behavior-and-Choice/README.md)
+
+### Workshop 02 Markets and Institutions
+
+[![Result preview](Microeconomics-Workshop-02-Markets-and-Institutions/figures/food-bank-results.svg)](Microeconomics-Workshop-02-Markets-and-Institutions/README.md)
+
+### Workshop 03 Game Theory
+
+[![Result preview](Microeconomics-Workshop-03-Game-Theory/figures/defector-evolution.svg)](Microeconomics-Workshop-03-Game-Theory/README.md)
+
+## Reproduction
+
+Clone this repository, then enter the assignment directory you want to run. Follow that section’s README for dependencies, data, entry points, and interpretation of its results. Relative file paths should be resolved from the assignment directory, rather than the collection root. Original reports retain their original language.
+
+## History and provenance
+
+All tracked files from every source default branch are preserved byte for byte under their source repository name. Original default-branch commits are retained as ancestors of this repository’s main branch. [MIGRATION.json](MIGRATION.json) records source commits, source tree hashes, and the complete file-to-blob mapping. The archived source repositories retain their original URLs and other references.
+
+Authorship, acknowledgments, data conditions, and licenses inside each section continue to apply. The collection does not replace section-specific licenses.
