@@ -19,7 +19,14 @@
           "type": "blob",
           "sha": "f7f6bafb181c6617cd4b78a8402b53de20082140"
         }
-      }
+      },
+      "preserved_refs": [
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "1c13f1e519c6af07e9c180619f2f6bdaa8e613fa",
+          "target_ref": "refs/heads/main"
+        }
+      ]
     },
     {
       "repository": "Mohammadmsh84/Microeconomics-Debate-02-Market-Freedom-and-Security",
@@ -43,7 +50,14 @@
           "type": "blob",
           "sha": "abe55ab354ef941664cafa866c7550f20094705d"
         }
-      }
+      },
+      "preserved_refs": [
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "4f56f481638a1dd3749d2e5b766fa6196edc05da",
+          "target_ref": "refs/heads/main"
+        }
+      ]
     },
     {
       "repository": "Mohammadmsh84/Microeconomics-Workshop-01-Behavior-and-Choice",
@@ -87,7 +101,14 @@
           "type": "blob",
           "sha": "d79fc66135e4b8c32ba93af7af1c43442e4a01b0"
         }
-      }
+      },
+      "preserved_refs": [
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "432e846cba1175bb0817793d7bb78c10ab47c300",
+          "target_ref": "refs/heads/main"
+        }
+      ]
     },
     {
       "repository": "Mohammadmsh84/Microeconomics-Workshop-02-Markets-and-Institutions",
@@ -121,7 +142,14 @@
           "type": "blob",
           "sha": "170b0f307f79e96b4a362da4b832de842d542906"
         }
-      }
+      },
+      "preserved_refs": [
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "d5e82d6f17f14a11e68e7a1386a27d5b835c048a",
+          "target_ref": "refs/heads/main"
+        }
+      ]
     },
     {
       "repository": "Mohammadmsh84/Microeconomics-Workshop-03-Game-Theory",
@@ -180,7 +208,14 @@
           "type": "blob",
           "sha": "9854fddc879ab82b2259cd6d71621e8c94c2ccc9"
         }
-      }
+      },
+      "preserved_refs": [
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "90e921c93191cb50f3a9334dacb59ace0b019152",
+          "target_ref": "refs/heads/main"
+        }
+      ]
     }
   ]
 }
