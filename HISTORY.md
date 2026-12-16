@@ -1,0 +1,11 @@
+# Original snapshots and Git history
+
+Every source default-branch history was imported before consolidation. The links below remain inside this consolidated repository. The section directories contain the original tracked files, with their original bytes and layout.
+
+| Section | Browse coursework | Original snapshot | Git history |
+| --- | --- | --- | --- |
+| Microeconomics-Debate-01-Political-Economy | [Files](Microeconomics-Debate-01-Political-Economy/) | [Snapshot](https://github.com/Mohammadmsh84/Microeconomics-Workshops-and-Debates/tree/1c13f1e519c6af07e9c180619f2f6bdaa8e613fa) | [Commits](https://github.com/Mohammadmsh84/Microeconomics-Workshops-and-Debates/commits/1c13f1e519c6af07e9c180619f2f6bdaa8e613fa/) |
+| Microeconomics-Debate-02-Market-Freedom-and-Security | [Files](Microeconomics-Debate-02-Market-Freedom-and-Security/) | [Snapshot](https://github.com/Mohammadmsh84/Microeconomics-Workshops-and-Debates/tree/4f56f481638a1dd3749d2e5b766fa6196edc05da) | [Commits](https://github.com/Mohammadmsh84/Microeconomics-Workshops-and-Debates/commits/4f56f481638a1dd3749d2e5b766fa6196edc05da/) |
+| Microeconomics-Workshop-01-Behavior-and-Choice | [Files](Microeconomics-Workshop-01-Behavior-and-Choice/) | [Snapshot](https://github.com/Mohammadmsh84/Microeconomics-Workshops-and-Debates/tree/432e846cba1175bb0817793d7bb78c10ab47c300) | [Commits](https://github.com/Mohammadmsh84/Microeconomics-Workshops-and-Debates/commits/432e846cba1175bb0817793d7bb78c10ab47c300/) |
+| Microeconomics-Workshop-02-Markets-and-Institutions | [Files](Microeconomics-Workshop-02-Markets-and-Institutions/) | [Snapshot](https://github.com/Mohammadmsh84/Microeconomics-Workshops-and-Debates/tree/d5e82d6f17f14a11e68e7a1386a27d5b835c048a) | [Commits](https://github.com/Mohammadmsh84/Microeconomics-Workshops-and-Debates/commits/d5e82d6f17f14a11e68e7a1386a27d5b835c048a/) |
+| Microeconomics-Workshop-03-Game-Theory | [Files](Microeconomics-Workshop-03-Game-Theory/) | [Snapshot](https://github.com/Mohammadmsh84/Microeconomics-Workshops-and-Debates/tree/90e921c93191cb50f3a9334dacb59ace0b019152) | [Commits](https://github.com/Mohammadmsh84/Microeconomics-Workshops-and-Debates/commits/90e921c93191cb50f3a9334dacb59ace0b019152/) |
